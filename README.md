@@ -75,8 +75,8 @@ Ensure you have the `uv` package manager installed.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/patternRecognitionLabII.git
-cd patternRecognitionLabII
+git clone https://github.com/scriptsledge/pattern-recognition-lab.git
+cd pattern-recognition-lab
 
 # 2. Run specific tasks
 uv run python task_01_knn.py
