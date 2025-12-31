@@ -18,11 +18,21 @@ print(f"Original Shape: {X.shape} (64 features)")
 print(f"Reduced Shape:  {X_reduced.shape} (2 features)")
 print(f"Explained Variance Ratio: {pca.explained_variance_ratio_}")
 
-# Step 4: Visualize
-plt.figure(facecolor='white')
+# Step 4: Visualize Comparison
+plt.figure(figsize=(12, 5), facecolor='white')
+
+# Subplot 1: Original Space (First 2 Features)
+plt.subplot(1, 2, 1)
+plt.scatter(X[:, 0], X[:, 1], c=y, cmap='plasma', alpha=0.6)
+plt.title("Original Space (1st 2 Features)")
+plt.xlabel("Feature 0"); plt.ylabel("Feature 1")
+
+# Subplot 2: Reduced Space (PCA)
+plt.subplot(1, 2, 2)
 plt.scatter(X_reduced[:, 0], X_reduced[:, 1], c=y, cmap='plasma', alpha=0.6)
-plt.colorbar(label='Digit Class')
-plt.title("PCA: Digits Projected to 2D")
+plt.title("Reduced Space (PCA 2D)")
 plt.xlabel("PC 1"); plt.ylabel("PC 2")
+
+plt.tight_layout()
 plt.savefig('task_03_output.png')
-print("Visualization saved as 'task_03_output.png'")
+print("Comparison plot saved as 'task_03_output.png'")

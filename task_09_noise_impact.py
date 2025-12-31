@@ -26,3 +26,6 @@ for level in noise_levels:
     acc = base_model.score(X_test_noisy, y_test)
     drop = base_acc - acc
     print(f"Noise: {level:.0%} -> Accuracy: {acc:.2%} (Drop: {drop:.2%})")
+
+print("\nJustification: Noise increases feature variance, causing data points")
+print("to cross decision boundaries, reducing separability and accuracy.")
