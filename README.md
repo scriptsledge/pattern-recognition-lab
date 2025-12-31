@@ -1,4 +1,4 @@
-# Pattern Recognition Lab II
+# Pattern Recognition Lab
 
 ![License](https://img.shields.io/badge/License-MIT-fab387?style=for-the-badge&logo=opensourceinitiative&logoColor=1e1e2e)
 ![Python](https://img.shields.io/badge/Python-3.12-89b4fa?style=for-the-badge&logo=python&logoColor=1e1e2e)
