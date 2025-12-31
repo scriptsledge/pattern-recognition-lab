@@ -14,8 +14,9 @@ clf = DecisionTreeClassifier(max_depth=3, random_state=42)
 clf.fit(X, y)
 
 # Step 3: Visualize
-plt.figure(figsize=(12, 6))
-plot_tree(clf, feature_names=data.feature_names, class_names=data.target_names, filled=True, fontsize=9)
+plt.figure(figsize=(12, 6), facecolor='#eff1f5')
+plot_tree(clf, feature_names=data.feature_names, class_names=data.target_names, 
+          filled=True, fontsize=9, rounded=True)
 plt.title("Decision Tree (Depth=3) on Wine Dataset")
 plt.savefig('task_07_output.png')
 

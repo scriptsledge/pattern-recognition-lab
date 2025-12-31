@@ -21,5 +21,17 @@ dist/
 *.egg-info/
 
 # OS
+
 .DS_Store
+
 Thumbs.db
+
+
+
+# UV / Project
+
+uv.lock
+
+pyproject.toml
+
+.python-version

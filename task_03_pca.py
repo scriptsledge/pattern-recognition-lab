@@ -19,7 +19,8 @@ print(f"Reduced Shape:  {X_reduced.shape} (2 features)")
 print(f"Explained Variance Ratio: {pca.explained_variance_ratio_}")
 
 # Step 4: Visualize
-plt.scatter(X_reduced[:, 0], X_reduced[:, 1], c=y, cmap='jet', alpha=0.6)
+plt.figure(facecolor='#eff1f5')
+plt.scatter(X_reduced[:, 0], X_reduced[:, 1], c=y, cmap='plasma', alpha=0.6)
 plt.colorbar(label='Digit Class')
 plt.title("PCA: Digits Projected to 2D")
 plt.xlabel("PC 1"); plt.ylabel("PC 2")
