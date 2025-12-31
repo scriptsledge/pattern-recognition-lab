@@ -25,7 +25,7 @@ best_k = k_values[accuracies.index(max(accuracies))]
 print(f"Optimal K found: {best_k} (Accuracy: {max(accuracies):.2%})")
 
 # Step 4: Plot
-plt.figure(facecolor='#eff1f5')
+plt.figure(facecolor='white')
 plt.plot(k_values, accuracies, marker='o', color='#1e66f5', linewidth=2)
 plt.title(f"KNN Accuracy vs K (Best: K={best_k})")
 plt.xlabel("K Neighbors"); plt.ylabel("Accuracy")

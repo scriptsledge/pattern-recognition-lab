@@ -16,6 +16,7 @@ labels = kmeans.predict(X)
 centers = kmeans.cluster_centers_
 
 # Step 3: Visualize
+plt.figure(facecolor='white')
 plt.scatter(X[:, 0], X[:, 1], c=labels, cmap='viridis', label='Points')
 plt.scatter(centers[:, 0], centers[:, 1], c='red', s=200, marker='X', label='Centroids')
 plt.title(f"K-Means (K={k_clusters})")
